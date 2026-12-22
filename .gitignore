@@ -1,0 +1,29 @@
+# Allowlist: в индекс попадает только явно разрешённое. Новый путь верхнего
+# уровня — добавить сюда строкой с `!`.
+/*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/AGENTS.md
+!/INSTALL.md
+!/UPDATE.md
+!/link.sh
+!/home/
+/home/*
+!/home/settings.json
+!/home/mcp.json
+!/home/agents/
+!/home/extensions/
+!/home/lib/
+!/home/ru/
+home/ru/*
+!/home/ru/AGENTS.md
+!/home/ru/skills/
+!/hooks/
+!/scripts/
+!/decisions/
+!/projects/
+
+.DS_Store
+*.bak
+*.orig

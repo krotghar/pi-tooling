@@ -1,0 +1,5 @@
+{
+  "skills": ["<DataRoot>/projects/<Project>/skills-pi"],
+  "prompts": ["<DataRoot>/projects/<Project>/prompts-pi"],
+  "enableSkillCommands": true
+}

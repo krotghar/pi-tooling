@@ -1,0 +1,45 @@
+{
+  "$schema": "https://pi.dev/schemas/mcp.schema.json",
+  "mcpServers": {
+    "figma_desktop": {
+      "enabled": false,
+      "type": "http",
+      "url": "http://127.0.0.1:3845/mcp",
+      "description": "Designs of the file open in Figma desktop: node reference code, structure, variables, screenshots",
+      "exposure": "hidden",
+      "toolExposure": {
+        "get_design_context": "direct",
+        "get_screenshot": "direct",
+        "get_metadata": "direct",
+        "get_variable_defs": "direct",
+        "get_code_connect_map": "direct"
+      }
+    },
+    "playwright": {
+      "enabled": false,
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@playwright/mcp@0.0.83",
+        "--extension",
+        "--executable-path",
+        "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+        "--snapshot-mode",
+        "none",
+        "--console-level",
+        "error",
+        "--output-dir",
+        "/tmp/pi-playwright-mcp"
+      ],
+      "description": "The user's Chrome via the Playwright Extension: open/close tabs, page text, screenshots",
+      "exposure": "hidden",
+      "toolExposure": {
+        "browser_tabs": "direct",
+        "browser_wait_for": "direct",
+        "browser_snapshot": "direct",
+        "browser_take_screenshot": "direct"
+      }
+    }
+  }
+}

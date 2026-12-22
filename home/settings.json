@@ -1,0 +1,14 @@
+{
+  "quietStartup": false,
+  "packages": [
+    "npm:@tintinweb/pi-subagents@0.27.0",
+    "npm:pi-web-access@0.49.0",
+    "npm:@juicesharp/rpiv-ask-user-question@2.16.0"
+  ],
+  "compaction": {
+    "enabled": true,
+    "reserveTokens": 16384,
+    "keepRecentTokens": 20000
+  },
+  "defaultThinkingLevel": "high"
+}
